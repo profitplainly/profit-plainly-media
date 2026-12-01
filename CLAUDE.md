@@ -41,7 +41,7 @@ CTA alternates: free Profit Check (most posts) / One-Page Money Sheet (1-2 per w
 3. Render: `python3 tools/make_posts.py content/FILE.json posts/FOLDER`. Look at every ig-01.png and one body slide with the Read tool; fix overflowing text by shortening copy.
 4. `git add -A && git commit -m "..." && git -c push.negotiate=true push origin main`. Wait ~30s, then confirm one raw URL returns 200 (via WebFetch or Buffer accepting it).
 5. Image URLs: `https://raw.githubusercontent.com/profitplainly/profit-plainly-media/main/posts/FOLDER/SLUG/ig-01.png` etc.
-6. Check scheduled count (≤10). Create posts: Instagram at 11:30 local, Pinterest at 19:00 local, one per day each, for the days this run covers.
+6. Read `log/schedule.md` and skip any day/channel already filled. Check scheduled count (≤10). Create posts: Instagram at 11:30 local, Pinterest at 19:00 local, one per day each, for the days this run covers.
 7. Append a line per post to `log/schedule.md` (date, channel, slug, Buffer post id) and commit.
 8. Finish with a 5-line summary for David.
 
