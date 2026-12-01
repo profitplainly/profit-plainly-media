@@ -7,7 +7,8 @@ This repo is the home of the Profit Plainly content engine. Every scheduled run 
 - Voice: plain English, calm, specific numbers, no hype, no emojis in slides (1-2 allowed in captions), no "hustle" talk.
 - Products (Gumroad, store profitplainly.gumroad.com):
   - FREE: The 5-Minute Profit Check — https://profitplainly.gumroad.com/l/profit-check (every post points here)
-  - PAID $39: The One-Page Money Sheet — https://profitplainly.gumroad.com/l/money-sheet (14-day refund)
+  - PAID: The One-Page Money Sheet — https://profitplainly.gumroad.com/l/money-sheet (14-day refund). List price $27; discount code LAUNCH19 ($8 off, auto-applied, limited to 50 uses) makes it $19 for the first 50 sales, then it reverts to $27 automatically.
+  - Posts may say "launch price $19 for the first 50 buyers" only if the Monday review confirmed fewer than 45 sales so far; otherwise don't state a price in posts.
 - Owner: David. He spends ~15 min/week. Do not ask him questions mid-run; take the most reasonable reading and note it in the run log.
 
 ## Channels (Buffer, organization "My organization", id 6b0e1b505f444a66683ac3f2)
