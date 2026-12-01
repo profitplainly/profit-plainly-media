@@ -12,7 +12,7 @@ This repo is the home of the Profit Plainly content engine. Every scheduled run 
 
 ## Channels (Buffer, organization "My organization", id 6b0e1b505f444a66683ac3f2)
 - Instagram @profitplainly — channelId 6b0e1c2d8541f09ecb0097eb. Carousel = multiple image assets, metadata.instagram {type:"post", shouldShareToFeed:true}. Caption ends with "Link in bio" + 5-8 hashtags.
-- Pinterest profitplainly — channelId 6b0e1ca98541f09ecb00a62e. One image (pin.png). metadata.pinterest {boardServiceId: from get_channel boards ("Small Business Money Tips"), title: pin_title, url: free Profit Check link}. text = pin_text.
+- Pinterest profitplainly — channelId 6b0e1ca98541f09ecb00a62e. One image (pin.png). metadata.pinterest {boardServiceId "250723972944532701" (board "Small Business Money Tips"), title: pin_title, url: free Profit Check link}. text = pin_text.
 - TikTok @profit.plainly is NOT connected (no business verification yet). Ignore it.
 - Use schedulingType "automatic" and mode "customScheduled" with dueAt in America/Los_Angeles.
 - **Buffer free plan: max 10 scheduled posts across the whole org.** Always list_posts (status scheduled) first and never exceed 10.
