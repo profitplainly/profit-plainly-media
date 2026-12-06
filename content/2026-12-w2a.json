@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "w02-1-year-in-5-numbers",
+    "pillar": "cash flow",
+    "slides": [
+      {"kind": "cover", "title": "Your 2026 in 5 numbers.", "body": "Most solopreneurs only know one of them"},
+      {"kind": "body", "title": "Numbers 1 to 3", "body": "1. Revenue: everything clients paid you\n\n2. Profit: revenue minus every business cost\n\n3. Owner pay: what you actually moved to your personal account"},
+      {"kind": "body", "title": "Numbers 4 and 5", "body": "4. Real hourly rate: profit ÷ ALL hours worked, admin included\n\n5. Taxes set aside: compare it with a tax pro's estimate before Jan 15"},
+      {"kind": "body", "title": "Example", "big": "$34.67/hr", "body": "$84,000 revenue − $21,600 costs = $62,400 profit\n$62,400 ÷ 1,800 hours = $34.67/hr"},
+      {"kind": "cta", "title": "Put all 5 on one page.", "body": "The One-Page Money Sheet tracks them month by month in 2027."}
+    ],
+    "caption": "Before the year ends, write down five numbers:\n\n1. Revenue\n2. Profit\n3. What you actually paid yourself\n4. Your real hourly rate (profit ÷ all hours worked)\n5. Taxes set aside so far\n\nExample: $84,000 revenue − $21,600 costs = $62,400 profit. Over 1,800 hours, that's $34.67/hr.\n\nEducational only, not tax advice.\n\nThe One-Page Money Sheet keeps all five on one page. Link in bio.\n\n#yearendreview #solopreneur #smallbusinessowner #freelancer #businessfinance #knowyournumbers #smallbusinesstips",
+    "pin": {"title": "Year-End Money Review: 5 Numbers to Know", "bullets": ["Revenue and profit", "What you paid yourself", "Real hourly rate", "Taxes set aside"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "Year end money review for freelancers: 5 numbers to know",
+    "pin_text": "Close out the year with 5 numbers: revenue, profit, owner pay, real hourly rate (profit divided by all hours), and taxes set aside. Example: $62,400 profit over 1,800 hours = $34.67/hr. Educational only."
+  },
+  {
+    "slug": "w02-2-holiday-cash-gap",
+    "pillar": "cash flow",
+    "slides": [
+      {"kind": "cover", "title": "December is slow. January rent isn't.", "body": "Plan the holiday cash gap now"},
+      {"kind": "body", "title": "Why the gap happens", "body": "Fewer projects start in December. Clients on holiday pay late. Invoices you send now may not clear until late January."},
+      {"kind": "body", "title": "Do the 6-week math", "body": "1. Add up every bill plus your own pay for the next 6 weeks.\n\n2. Add up only the payments you're confident will arrive in that window.\n\n3. Subtract."},
+      {"kind": "body", "title": "Example", "big": "$3,200 gap", "body": "6 weeks of costs and owner pay: $7,800\nPayments likely to arrive: $4,600\n$7,800 − $4,600 = $3,200 to cover"},
+      {"kind": "cta", "title": "See your gap before it hits.", "body": "Free 5-Minute Profit Check. Shows your runway in months."}
+    ],
+    "caption": "Slow December invoices become a tight January.\n\nThe 6-week check:\nBills + your pay for the next 6 weeks − payments you're confident will arrive = your gap.\n\nExample: $7,800 − $4,600 = $3,200 to cover.\n\nWays to close it: invoice finished work this week, ask for deposits on January projects, and push non-urgent purchases to February.\n\nFree 5-Minute Profit Check shows your runway. Link in bio.\n\n#cashflow #solopreneur #freelancelife #smallbusinesstips #smallbusinessowner #businessfinance",
+    "pin": {"title": "Plan Your Holiday Cash Gap in 3 Steps", "bullets": ["Add 6 weeks of bills + your pay", "Add payments sure to arrive", "Subtract: that's your gap"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "Holiday cash flow for freelancers: plan the January gap",
+    "pin_text": "December is slow and clients pay late. Add up 6 weeks of bills and owner pay, subtract the payments you're sure will arrive. Example: $7,800 - $4,600 = a $3,200 gap to plan for now."
+  },
+  {
+    "slug": "w02-3-subscription-audit",
+    "pillar": "should I buy it",
+    "slides": [
+      {"kind": "cover", "title": "$29 a month is $348 a year.", "body": "Check your tools before Jan 1 renewals"},
+      {"kind": "body", "title": "Step 1: list every tool", "body": "Name, monthly cost, renewal date, and the last time you used it.\n\nCheck your card statements, not your memory."},
+      {"kind": "body", "title": "Step 2: the yearly number", "big": "$1,260/yr", "body": "$12 + $29 + $15 + $49 = $105/month\n$105 × 12 = $1,260 a year"},
+      {"kind": "body", "title": "Step 3: keep, downgrade, or cut", "body": "Keep: you use it weekly and it saves time or earns money.\n\nDowngrade: you only use one feature.\n\nCut: you haven't opened it in 60 days."},
+      {"kind": "cta", "title": "Know what you can afford.", "body": "Free 5-Minute Profit Check. See your costs and runway."}
+    ],
+    "caption": "Many tools renew on Jan 1. Do a 20-minute audit first.\n\n1. List every tool from your card statements\n2. Multiply each monthly cost by 12\n3. Keep, downgrade, or cut\n\nExample: four small tools at $12, $29, $15 and $49 = $105/month, or $1,260 a year.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#subscriptionaudit #solopreneur #smallbusinesstips #freelancer #businessexpenses #smallbusinessowner",
+    "pin": {"title": "Subscription Audit Before Jan 1 Renewals", "bullets": ["List every tool from statements", "Monthly cost × 12", "Keep, downgrade, or cut"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "Small business subscription audit checklist before renewals",
+    "pin_text": "Before annual renewals hit: list every tool, multiply monthly cost by 12, then keep, downgrade, or cut. Example: $12 + $29 + $15 + $49 = $105/month, or $1,260 a year."
+  }
+]
