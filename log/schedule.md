@@ -16,6 +16,12 @@
 | 2026-12-05 | pinterest | w01-5-can-i-afford-it | 6b11fa429026e6ba102c0cf7 |
 | 2026-12-06 | pinterest | w01-6-price-a-job | 6b11fa43f33bd5fbb844fd87 |
 | 2026-12-07 | pinterest | w01-7-client-worth-it | 6b11fa4385b86586cc2d51a3 |
+| 2026-12-08 | instagram | w02-1-year-in-5-numbers | 6b15eef0e73672f5f7ce3c0c |
+| 2026-12-08 | pinterest | w02-1-year-in-5-numbers | 6b15eef168318216fab705be |
+| 2026-12-09 | instagram | w02-2-holiday-cash-gap | 6b15eef268318216fab707da |
+| 2026-12-09 | pinterest | w02-2-holiday-cash-gap | 6b15eef368318216fab7082a |
+| 2026-12-10 | instagram | w02-3-subscription-audit | 6b15eef3e154bdb5d42e2d1c |
+| 2026-12-10 | pinterest | w02-3-subscription-audit | 6b15eef4e154bdb5d42e2d46 |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -26,3 +32,9 @@ Run log 2026-12-03 (Thursday batch, covers Fri Dec 4 - Sun Dec 6):
 - Dec 7 (Mon) is now filled on both channels, so the Sunday Dec 6 batch should cover Tue Dec 8 - Thu Dec 10 (3 posts) using the w2 plan (year-end review + cash flow).
 - Captions: added "Link in bio" before the hashtags (the original w1 captions lacked it). w01-6/7 captions point to the free Profit Check to offset the Money Sheet-heavy slide CTAs (w01-4..7 slides all end on the Money Sheet). No price stated anywhere.
 - Buffer after this run: 9/10 scheduled. All raw image URLs returned 200.
+
+Run log 2026-12-06 (Sunday batch, covers Mon Dec 7 - Thu Dec 10):
+- Dec 7 was already filled (w01-7), so wrote 3 posts (not 4) for Dec 8-10: content/2026-12-w2a.json, rendered to posts/2026-12-w2a/.
+- Topics follow the w2 plan: year-end 5 numbers (cash flow, Money Sheet CTA, tax disclaimer in caption), holiday cash gap (cash flow, Profit Check), subscription audit before Jan 1 renewals (should I buy it, Profit Check). Example math checked in Python. No price stated.
+- Taxes and paying yourself were left for the Thursday Dec 10 batch (Fri Dec 11 - Sun Dec 13) to keep the pillar rotation even. Hooks used from plan.md: #1, #4, #7.
+- Buffer after this run: 9/10 scheduled. All raw image URLs returned 200; no post errors.
