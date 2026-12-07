@@ -22,6 +22,8 @@
 | 2026-12-09 | pinterest | w02-2-holiday-cash-gap | 6b15eef368318216fab7082a |
 | 2026-12-10 | instagram | w02-3-subscription-audit | 6b15eef3e154bdb5d42e2d1c |
 | 2026-12-10 | pinterest | w02-3-subscription-audit | 6b15eef4e154bdb5d42e2d46 |
+| 2026-12-11 | instagram (reel) | w01-1-profit-vs-bank | 6b1700acf6edd711334e7c84 |
+| 2026-12-12 | instagram (reel) | w01-5-can-i-afford-it | 6b1700ad989ff7ff3c15aec4 |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -38,3 +40,9 @@ Run log 2026-12-06 (Sunday batch, covers Mon Dec 7 - Thu Dec 10):
 - Topics follow the w2 plan: year-end 5 numbers (cash flow, Money Sheet CTA, tax disclaimer in caption), holiday cash gap (cash flow, Profit Check), subscription audit before Jan 1 renewals (should I buy it, Profit Check). Example math checked in Python. No price stated.
 - Taxes and paying yourself were left for the Thursday Dec 10 batch (Fri Dec 11 - Sun Dec 13) to keep the pillar rotation even. Hooks used from plan.md: #1, #4, #7.
 - Buffer after this run: 9/10 scheduled. All raw image URLs returned 200; no post errors.
+
+Run log 2026-12-07 (Monday, after review; David asked for Reels):
+- Week 1 IG carousels reached ~1 account total. David asked for Reels to push reach and does NOT want to share from his other channels; don't suggest that again.
+- Added tools/make_reel.py (carousel folder -> 1080x1920 MP4, 14.4s, crossfades, silent audio, "Swipe" prompt hidden). Rendered Reels for w01-1 and w01-5 (the only posts with any views). Captions reuse the originals, both point to the free Profit Check.
+- Scheduled as IG Reels Fri Dec 11 and Sat Dec 12 at 11:30 PT. Buffer now 10/10.
+- Thursday Dec 10 batch: IG Dec 11-12 are filled; it covers IG Dec 13 + Pinterest Dec 11-13. Slots free up as Dec 7-10 posts send. Consider rendering each new carousel as a Reel too and alternating formats so the next Monday review can compare reach.
