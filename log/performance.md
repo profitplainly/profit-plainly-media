@@ -11,3 +11,7 @@ _Rewritten 2026-12-01 (monthly refresh). November had no posts. The engine went 
 - **Price messaging:** no Monday review has confirmed a sales count yet, so posts must NOT state the $19 launch price (CLAUDE.md rule).
 
 ## Weekly notes
+
+### 2026-12-07 (Monday)
+- Sales: David confirmed 0 One-Page Money Sheet sales so far (well under 45), so posts may now say "launch price $19 for the first 50 buyers". Re-confirm the count at each Monday review; stop using the line once sales reach 45.
+- Applied: added the launch-price line to the Dec 8 IG caption (w02-1, Buffer 6b15eef0e73672f5f7ce3c0c).

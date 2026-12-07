@@ -22,7 +22,7 @@ December is when solopreneurs look back at the year and plan January. Angles:
 | w5 | Dec 28–Jan 3 | Taxes + new-year numbers | "Jan 15 is coming" lead-in, 2027 tax set-aside account, first-week-of-January money routine. |
 
 Pillar mix target for the month (~27 IG posts): cash flow 6, taxes 5, pricing 6, paying yourself 5, should I buy it 5. Shift by 2–3 toward the winner after Dec 14.
-CTA: free Profit Check on most posts. Money Sheet 1–2 per week (the year-end review and 2027 owner pay posts fit it best). **Don't state a price** until a Monday review confirms fewer than 45 sales.
+CTA: free Profit Check on most posts. Money Sheet 1–2 per week (the year-end review and 2027 owner pay posts fit it best). Price: 0 sales confirmed Dec 7, so Money Sheet CTAs may say "launch price $19 for the first 50 buyers" (re-check the count each Monday).
 
 ### Fresh hook ideas (not used in w1)
 Check all example math in Python before rendering.
