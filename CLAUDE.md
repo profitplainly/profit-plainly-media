@@ -13,6 +13,8 @@ This repo is the home of the Profit Plainly content engine. Every scheduled run 
 
 ## Channels (Buffer, organization "My organization", id 6b0e1b505f444a66683ac3f2)
 - Instagram @profitplainly — channelId 6b0e1c2d8541f09ecb0097eb. Carousel = multiple image assets, metadata.instagram {type:"post", shouldShareToFeed:true}. Caption ends with "Link in bio" + 5-8 hashtags.
+  - Reel = one video asset `{video:{url: .../reel.mp4, metadata:{thumbnailOffset:1000}}}`, metadata.instagram {type:"reel", shouldShareToFeed:true}. Render with `python3 tools/make_reel.py posts/FOLDER/SLUG` (makes reel.mp4 from the 5 slides: 1080x1920, ~14s, silent audio track, "Swipe" prompt hidden). Same caption rules as carousels.
+  - **Format alternation (David, Dec 7):** Instagram alternates Reel and carousel day by day. Look at the last Instagram row in `log/schedule.md` (rows marked "instagram (reel)" are Reels) and start with the opposite format. Pinterest is unaffected (always pin.png).
 - Pinterest profitplainly — channelId 6b0e1ca98541f09ecb00a62e. One image (pin.png). metadata.pinterest {boardServiceId "250723972944532701" (board "Small Business Money Tips"), title: pin_title, url: free Profit Check link}. text = pin_text.
 - TikTok @profit.plainly is NOT connected (no business verification yet). Ignore it.
 - Use schedulingType "automatic" and mode "customScheduled" with dueAt in America/Los_Angeles.
@@ -23,7 +25,7 @@ This repo is the home of the Profit Plainly content engine. Every scheduled run 
 2. No income claims, no fake testimonials, no invented sales numbers or "I made $X" stories. Examples are labeled examples with realistic, internally consistent math. Check every number in Python before rendering.
 3. No mentions of Dutch Hill, David, or any real person/company.
 4. One post per channel per day, max.
-5. Never DM, follow, like, or comment on other accounts. Never change account settings, bios, or passwords.
+5. Never DM, follow, like, or comment on other accounts. Never change account settings, bios, or passwords. Don't suggest David share Profit Plainly from his own/other channels; he has said no.
 6. Never touch Gumroad prices or listings.
 7. If anything errors (Buffer post status "error", disconnected channel, image URL 404), stop that step, log it, and tell David in the run summary. Do not retry more than once.
 
@@ -39,16 +41,16 @@ CTA alternates: free Profit Check (most posts) / One-Page Money Sheet (1-2 per w
 ## Weekly batch procedure (Sunday covers Mon-Thu, Thursday covers Fri-Sun)
 1. `git pull`. Read `log/performance.md` (latest learnings) and the last 3 `content/*.json` files so you don't repeat hooks.
 2. Write `content/YYYY-MM-wN[a|b].json` following the schema of `content/2026-12-w1.json` (slug, pillar, 5 slides: cover/body/body/body/cta, caption, pin{title,bullets,cta}, pin_title, pin_text). 4 posts for Sunday runs, 3 for Thursday runs.
-3. Render: `python3 tools/make_posts.py content/FILE.json posts/FOLDER`. Look at every ig-01.png and one body slide with the Read tool; fix overflowing text by shortening copy.
+3. Render: `python3 tools/make_posts.py content/FILE.json posts/FOLDER`. Look at every ig-01.png and one body slide with the Read tool; fix overflowing text by shortening copy. Then, for each post whose Instagram day falls on a Reel day (see Format alternation), run `tools/make_reel.py` on its folder and check one frame (e.g. `ffmpeg -ss 1 -i reel.mp4 -frames:v 1 check.png`) with the Read tool.
 4. `git add -A && git commit -m "..." && git -c push.negotiate=true push origin main`. Wait ~30s, then confirm one raw URL returns 200 (via WebFetch or Buffer accepting it).
-5. Image URLs: `https://raw.githubusercontent.com/profitplainly/profit-plainly-media/main/posts/FOLDER/SLUG/ig-01.png` etc.
+5. Image URLs: `https://raw.githubusercontent.com/profitplainly/profit-plainly-media/main/posts/FOLDER/SLUG/ig-01.png` etc. Reel URL: same folder, `reel.mp4`.
 6. Read `log/schedule.md` and skip any day/channel already filled. Check scheduled count (≤10). Create posts: Instagram at 11:30 local, Pinterest at 19:00 local, one per day each, for the days this run covers.
-7. Append a line per post to `log/schedule.md` (date, channel, slug, Buffer post id) and commit.
+7. Append a line per post to `log/schedule.md` (date, channel, slug, Buffer post id) and commit. Write the channel as "instagram (reel)" or "instagram (carousel)" so the next run can alternate.
 8. Finish with a 5-line summary for David.
 
 ## Monday review procedure
 1. `get_aggregated_post_metrics` for last 7 days per channel, and `list_posts` (sent, includeMetrics) for per-post numbers.
-2. Rank posts by saves+shares (Instagram) and outbound clicks/saves (Pinterest). Note which pillar/hook style won.
+2. Rank posts by saves+shares (Instagram) and outbound clicks/saves (Pinterest). Note which pillar/hook style won. Also compare Instagram Reels vs carousels (average views and reach per post) and say which format is ahead; after 3 weeks of data, recommend whether to keep alternating or lean to the winner.
 3. Append findings to `log/performance.md` (dated, 5 bullets max) and commit. Next batches lean toward winners.
 4. Summary to David: posts sent, best post, worst post, any errors, one recommendation.
 
