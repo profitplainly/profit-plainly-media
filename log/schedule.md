@@ -24,6 +24,9 @@
 | 2026-12-10 | pinterest | w02-3-subscription-audit | 6b15eef4e154bdb5d42e2d46 |
 | 2026-12-11 | instagram (reel) | w01-1-profit-vs-bank | 6b1700acf6edd711334e7c84 |
 | 2026-12-12 | instagram (reel) | w01-5-can-i-afford-it | 6b1700ad989ff7ff3c15aec4 |
+| 2026-12-11 | pinterest | w02-4-tax-account-2027 | 6b1b3503fb84a69829f120ef |
+| 2026-12-12 | pinterest | w02-5-owner-pay-2027 | 6b1b350b573182298183d135 |
+| 2026-12-13 | pinterest | w02-6-raise-rates-january | 6b1b350c1f13833596b8cb24 |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -46,3 +49,11 @@ Run log 2026-12-07 (Monday, after review; David asked for Reels):
 - Added tools/make_reel.py (carousel folder -> 1080x1920 MP4, 14.4s, crossfades, silent audio, "Swipe" prompt hidden). Rendered Reels for w01-1 and w01-5 (the only posts with any views). Captions reuse the originals, both point to the free Profit Check.
 - Scheduled as IG Reels Fri Dec 11 and Sat Dec 12 at 11:30 PT. Buffer now 10/10.
 - Thursday Dec 10 batch: IG Dec 11-12 are filled; it covers IG Dec 13 + Pinterest Dec 11-13. Slots free up as Dec 7-10 posts send. Consider rendering each new carousel as a Reel too and alternating formats so the next Monday review can compare reach.
+
+Run log 2026-12-10 (Thursday batch, covers Fri Dec 11 - Sun Dec 13):
+- ERROR: Buffer shows the Dec 9 IG post (w02-2, 6b15eef268318216fab707da) and the Dec 10 IG post (w02-3, 6b15eef3e154bdb5d42e2d1c) as "error": "Instagram flagged this post as potential spam." Buffer also lists a network copy of w02-2 as sent on IG at 11:32 PT Dec 9 (id 6b19ebeea1c591beca2c13a7), so w02-2 is probably live anyway; w02-3 has no live copy. Did NOT retry either (rule 7, and retrying a spam-flagged post risks a duplicate or a stronger flag).
+- IG Dec 13 (carousel day by alternation) left EMPTY on purpose: two flagged posts in a row, so no new automated IG posts until David checks the account (Instagram app > Settings > Account status). w02-6-raise-rates-january is rendered and ready to schedule as the Dec 13 or next IG carousel. The Dec 11/12 Reels (his request) were left scheduled; note their captions closely repeat the Dec 1 / Dec 5 captions, which Instagram can read as duplicate content.
+- Wrote content/2026-12-w2b.json (3 posts: taxes / paying yourself / pricing), rendered to posts/2026-12-w2b/. Math checked in Python. Owner-pay caption carries the $19 launch-price line (0 sales as of Dec 7). Pins all point to the free Profit Check.
+- Pinterest Dec 11-13 scheduled at 19:00 PT. upload_asset failed ("connector requires additional permissions"); attaching the raw GitHub URL directly in create_post worked, as before.
+- Unused IG carousels ready for later days: w02-4-tax-account-2027, w02-5-owner-pay-2027, w02-6-raise-rates-january (no Reels rendered yet).
+- Buffer after this run: 6 scheduled + 2 in error (8 counting errors).
