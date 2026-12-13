@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "w03-1-write-off-not-free",
+    "pillar": "should I buy it",
+    "slides": [
+      {"kind": "cover", "title": "A write-off doesn't make it free.", "body": "Read this before buying gear in December"},
+      {"kind": "body", "title": "What a deduction does", "body": "It lowers your taxable profit.\n\nYou still pay the full price. You just pay less tax on what's left."},
+      {"kind": "body", "title": "Example", "big": "$750", "body": "$1,000 purchase\nAt a 25% combined tax rate, about $250 less tax\nYou're still out $750"},
+      {"kind": "body", "title": "Ask first", "body": "Would you buy it with no deduction?\n\nWill it earn back the $750?\n\nCan your runway handle it?"},
+      {"kind": "cta", "title": "Check your runway first.", "body": "Free 5-Minute Profit Check. See what you can afford."}
+    ],
+    "caption": "December is when \"buy it for the write-off\" gets loud.\n\nA deduction lowers taxable profit. It doesn't refund the price.\n\nExample: a $1,000 purchase at a 25% combined tax rate saves about $250 in tax. You're still out $750.\n\nIf you'd buy it anyway, fine. If the deduction is the only reason, wait.\n\nEducational only, not tax advice.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#taxdeductions #solopreneur #smallbusinessowner #selfemployed #businessfinance #freelancer",
+    "pin": {
+      "title": "A Write-Off Doesn't Make It Free",
+      "bullets": ["A deduction lowers taxable profit", "$1,000 at 25% saves about $250", "You still pay $750"],
+      "cta": "Free 5-Minute Profit Check"
+    },
+    "pin_title": "Should I buy business equipment for the tax write-off before year end?",
+    "pin_text": "A tax deduction lowers taxable profit; it doesn't make a purchase free. Example: $1,000 at a 25% combined rate saves about $250, so you still pay $750. Buy it only if you'd buy it anyway. Educational only, not tax advice."
+  },
+  {
+    "slug": "w03-2-money-date",
+    "pillar": "cash flow",
+    "slides": [
+      {"kind": "cover", "title": "The 15-minute money date.", "body": "First Monday of every month"},
+      {"kind": "body", "title": "What to bring", "body": "Last month's bank statement\n\nYour invoices, paid and unpaid\n\nYour tax account balance"},
+      {"kind": "body", "title": "Check 4 numbers", "body": "1. Revenue\n2. Profit\n3. What you paid yourself\n4. Months of runway"},
+      {"kind": "body", "title": "Example: runway", "big": "3.6 months", "body": "$14,400 in the bank\n÷ $4,000 monthly costs, incl. your pay\n= 3.6 months"},
+      {"kind": "cta", "title": "Keep it on one page.", "body": "The One-Page Money Sheet holds all 4 numbers, month by month."}
+    ],
+    "caption": "One short appointment a month beats a year-end panic.\n\nFirst Monday of the month, 15 minutes:\n1. Revenue\n2. Profit\n3. What you paid yourself\n4. Months of runway\n\nExample: $14,400 in the bank ÷ $4,000 monthly costs (including your pay) = 3.6 months.\n\nPut the first one on your calendar for Jan 4.\n\nThe One-Page Money Sheet keeps all four on one page. Link in bio.\n\n#moneyroutine #solopreneur #knowyournumbers #smallbusinesstips #freelancelife #cashflow",
+    "pin": {
+      "title": "The 15-Minute Monthly Money Date",
+      "bullets": ["First Monday of every month", "Revenue, profit, owner pay", "Months of runway"],
+      "cta": "Free 5-Minute Profit Check"
+    },
+    "pin_title": "Monthly money routine for freelancers: a 15-minute checklist",
+    "pin_text": "Once a month, check 4 numbers: revenue, profit, what you paid yourself, and months of runway. Example: $14,400 in the bank divided by $4,000 monthly costs (including your pay) = 3.6 months of runway."
+  },
+  {
+    "slug": "w03-3-minimum-fee",
+    "pillar": "pricing",
+    "slides": [
+      {"kind": "cover", "title": "Small jobs can cost you money.", "body": "Set a minimum project fee"},
+      {"kind": "body", "title": "The hidden hours", "body": "Every job has a call, emails, setup and an invoice.\n\nThose hours don't shrink when the job does."},
+      {"kind": "body", "title": "Example", "big": "$42.86/hr", "body": "Quoted: 2 hours × $75 = $150\nPlus 1.5 hours of admin\n$150 ÷ 3.5 hours = $42.86/hr"},
+      {"kind": "body", "title": "Set your minimum", "big": "$275", "body": "(Admin hours + smallest job) × rate\n(1.5 + 2) × $75 = $262.50\nRound up to $275"},
+      {"kind": "cta", "title": "Find your real hourly rate.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "A \"quick\" 2-hour job still comes with a call, emails, setup and an invoice.\n\nExample: 2 hours × $75 = $150. Add 1.5 hours of admin and you earned $42.86 an hour.\n\nA minimum fee fixes it:\n(admin hours + smallest real job) × your rate\n(1.5 + 2) × $75 = $262.50, rounded up to $275.\n\nA common starting point, not a rule. Adjust for your work.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#pricingstrategy #freelancetips #solopreneur #consultant #smallbusinessowner #freelancer",
+    "pin": {
+      "title": "Set a Minimum Project Fee",
+      "bullets": ["Count the admin hours", "(Admin + smallest job) × rate", "Example: $275 minimum"],
+      "cta": "Free 5-Minute Profit Check"
+    },
+    "pin_title": "How to set a minimum project fee as a freelancer",
+    "pin_text": "Small jobs carry the same calls, emails and invoicing as big ones. Example: a $150 job plus 1.5 hours of admin pays $42.86/hour. Minimum fee = (admin hours + smallest real job) x rate: (1.5 + 2) x $75 = $262.50, round to $275."
+  },
+  {
+    "slug": "w03-4-tax-folder",
+    "pillar": "taxes",
+    "slides": [
+      {"kind": "cover", "title": "Your year-end tax folder.", "body": "What to gather before January"},
+      {"kind": "body", "title": "Income", "body": "1099 forms from clients and payment apps\n\nYour own list of invoices paid this year"},
+      {"kind": "body", "title": "Costs", "body": "Receipts for bigger purchases\n\nMileage log, if you drive for work\n\nYour software and subscriptions list"},
+      {"kind": "body", "title": "Tax already paid", "big": "$5,700", "body": "Estimated payments so far:\n$1,800 + $1,800 + $2,100 = $5,700\nWrite down each date and amount"},
+      {"kind": "cta", "title": "Hand over one folder.", "body": "Free 5-Minute Profit Check. See your profit for the year."}
+    ],
+    "caption": "January is easier when the paperwork is already in one place.\n\nStart a folder now:\n- 1099s from clients and payment apps\n- Your own list of invoices paid\n- Receipts for bigger purchases\n- Mileage log, if you drive for work\n- Estimated tax payments made, with dates\n\nExample: $1,800 + $1,800 + $2,100 = $5,700 paid so far.\n\nThe usual federal date for the last 2026 estimated payment is Jan 15. Educational only, not tax advice.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#taxprep #selfemployed #freelancetaxes #solopreneur #smallbusinesstips #estimatedtaxes",
+    "pin": {
+      "title": "Year-End Tax Folder Checklist",
+      "bullets": ["1099s and your invoice list", "Receipts and mileage log", "Estimated payments with dates"],
+      "cta": "Free 5-Minute Profit Check"
+    },
+    "pin_title": "Year end tax checklist for self employed: what to gather before January",
+    "pin_text": "Gather in one folder: 1099s from clients and payment apps, your invoice list, receipts for bigger purchases, mileage log, and estimated tax payments with dates (example: $1,800 + $1,800 + $2,100 = $5,700). Educational only, not tax advice."
+  }
+]
