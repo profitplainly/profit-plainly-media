@@ -27,6 +27,14 @@
 | 2026-12-11 | pinterest | w02-4-tax-account-2027 | 6b1b3503fb84a69829f120ef |
 | 2026-12-12 | pinterest | w02-5-owner-pay-2027 | 6b1b350b573182298183d135 |
 | 2026-12-13 | pinterest | w02-6-raise-rates-january | 6b1b350c1f13833596b8cb24 |
+| 2026-12-14 | instagram (carousel) | w03-1-write-off-not-free | 6b1f298f5764005428a8be68 |
+| 2026-12-14 | pinterest | w03-1-write-off-not-free | 6b1f299a5f81751efe36e4dc |
+| 2026-12-15 | instagram (reel) | w03-2-money-date | 6b1f299a5764005428a8bea2 |
+| 2026-12-15 | pinterest | w03-2-money-date | 6b1f299b4e5641fbccef9b00 |
+| 2026-12-16 | instagram (carousel) | w03-3-minimum-fee | 6b1f29aecc218f1d97d451e1 |
+| 2026-12-16 | pinterest | w03-3-minimum-fee | 6b1f29ae4e5641fbccef9f9e |
+| 2026-12-17 | instagram (reel) | w03-4-tax-folder | 6b1f29af409ff957989c230a |
+| 2026-12-17 | pinterest | w03-4-tax-folder | 6b1f29af5764005428a8c128 |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -57,3 +65,10 @@ Run log 2026-12-10 (Thursday batch, covers Fri Dec 11 - Sun Dec 13):
 - Pinterest Dec 11-13 scheduled at 19:00 PT. upload_asset failed ("connector requires additional permissions"); attaching the raw GitHub URL directly in create_post worked, as before.
 - Unused IG carousels ready for later days: w02-4-tax-account-2027, w02-5-owner-pay-2027, w02-6-raise-rates-january (no Reels rendered yet).
 - Buffer after this run: 6 scheduled + 2 in error (8 counting errors).
+
+Run log 2026-12-13 (Sunday batch, covers Mon Dec 14 - Thu Dec 17):
+- Instagram resumed. Buffer shows that both spam-flagged posts did go live: w02-2 (network copy 6b19ebeea1c591beca2c13a7, Dec 9) and w02-3 (network copy 6b1b3d7aa612f314d8412479, Dec 10, 11:32 PT). The Dec 11/12 Reels then sent with no errors. So the flags look like Buffer-side false alarms, not a block. The two old "error" entries were left alone (no retry, no delete). IG Dec 13 stays empty (it was past 11:30 PT when this run started).
+- Wrote content/2026-12-w3a.json (4 posts), rendered to posts/2026-12-w3a/: write-off myth (should I buy it, tax disclaimer), 15-minute money date (cash flow, Money Sheet CTA), minimum project fee (pricing), year-end tax folder (taxes, disclaimer, Jan 15 mention). Math checked in Python. No price stated (the launch-price line was left out because the Monday review is tomorrow).
+- Alternation: last IG was the Dec 12 Reel, so Dec 14 carousel, Dec 15 Reel (w03-2), Dec 16 carousel, Dec 17 Reel (w03-4). Pinterest Dec 14-17 at 19:00 PT. Images and Reels attached by raw GitHub URL; all returned 200.
+- Not covered here: paying yourself (left for the Thursday Dec 17 batch, Fri Dec 18 - Sun Dec 20). Unused IG carousels still ready: w02-4-tax-account-2027, w02-5-owner-pay-2027, w02-6-raise-rates-january (their pins already ran); the Thursday batch can use w02-5 for the paying-yourself slot.
+- Buffer after this run: 9 scheduled (Pinterest Dec 13 + 8 new) + 2 old error entries.
