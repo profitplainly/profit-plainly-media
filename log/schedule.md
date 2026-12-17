@@ -35,6 +35,12 @@
 | 2026-12-16 | pinterest | w03-3-minimum-fee | 6b1f29ae4e5641fbccef9f9e |
 | 2026-12-17 | instagram (reel) | w03-4-tax-folder | 6b1f29af409ff957989c230a |
 | 2026-12-17 | pinterest | w03-4-tax-folder | 6b1f29af5764005428a8c128 |
+| 2026-12-18 | instagram (carousel) | w03-5-what-you-paid-yourself | 6b246f9f1944729d8893e1da |
+| 2026-12-18 | pinterest | w03-5-what-you-paid-yourself | 6b246f9f9ad967ec1ed8b263 |
+| 2026-12-19 | instagram (reel) | w03-6-zero-invoices | 6b246fa04487d8c969095f8a |
+| 2026-12-19 | pinterest | w03-6-zero-invoices | 6b246fa151188606e6fc4671 |
+| 2026-12-20 | instagram (carousel) | w03-7-raise-three-ways | 6b246fa151188606e6fc4672 |
+| 2026-12-20 | pinterest | w03-7-raise-three-ways | 6b246fa24487d8c969095f8f |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -72,3 +78,10 @@ Run log 2026-12-13 (Sunday batch, covers Mon Dec 14 - Thu Dec 17):
 - Alternation: last IG was the Dec 12 Reel, so Dec 14 carousel, Dec 15 Reel (w03-2), Dec 16 carousel, Dec 17 Reel (w03-4). Pinterest Dec 14-17 at 19:00 PT. Images and Reels attached by raw GitHub URL; all returned 200.
 - Not covered here: paying yourself (left for the Thursday Dec 17 batch, Fri Dec 18 - Sun Dec 20). Unused IG carousels still ready: w02-4-tax-account-2027, w02-5-owner-pay-2027, w02-6-raise-rates-january (their pins already ran); the Thursday batch can use w02-5 for the paying-yourself slot.
 - Buffer after this run: 9 scheduled (Pinterest Dec 13 + 8 new) + 2 old error entries.
+
+Run log 2026-12-17 (Thursday batch, covers Fri Dec 18 - Sun Dec 20):
+- Buffer showed 2 new IG "error: Instagram flagged this post as potential spam" entries: the Dec 14 carousel (w03-1, 6b1f298f5764005428a8be68) and the Dec 16 carousel (w03-3, 6b1f29aecc218f1d97d451e1). Both went live anyway as network copies ~3 min later (6b2083a13c93776a768cce78, 6b2326b699560a8a1234f45a). Same as Dec 9/10. Pattern so far: every IG carousel since Dec 9 gets this flag in Buffer; every Reel sends cleanly. Not retried, not deleted (4 old error entries now sit in Buffer).
+- Wrote content/2026-12-w3b.json (3 posts), rendered to posts/2026-12-w3b/: what you paid yourself in 2026 (paying yourself, Money Sheet CTA), zero-invoice runway test (should I buy it / runway, Reel with a question hook on frame 1), one price increase three ways (pricing). Math checked in Python (the check caught one bad example sum, fixed before render). No price stated (no sales count confirmed since Dec 7).
+- Chose new paying-yourself content over the older w02-5 carousel because w02-5's pin already ran; w02-4, w02-5, w02-6 remain unused on IG.
+- Alternation: last IG was the Dec 17 Reel, so Dec 18 carousel, Dec 19 Reel, Dec 20 carousel. Pinterest Dec 18-20 at 19:00 PT. Media attached by raw GitHub URL; Buffer accepted all and files confirmed on GitHub.
+- Next run (Sunday Dec 20) covers Mon Dec 21 - Thu Dec 24; next IG is a Reel. Buffer after this run: 7 scheduled (Pinterest Dec 17 + 6 new) + 4 old error entries.
