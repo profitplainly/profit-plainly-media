@@ -41,6 +41,14 @@
 | 2026-12-19 | pinterest | w03-6-zero-invoices | 6b246fa151188606e6fc4671 |
 | 2026-12-20 | instagram (carousel) | w03-7-raise-three-ways | 6b246fa151188606e6fc4672 |
 | 2026-12-20 | pinterest | w03-7-raise-three-ways | 6b246fa24487d8c969095f8f |
+| 2026-12-21 | instagram (reel) | w04-1-money-calendar-2027 | 6b2864280a2e7b2b42a50928 |
+| 2026-12-21 | pinterest | w04-1-money-calendar-2027 | 6b2864290a2e7b2b42a50929 |
+| 2026-12-22 | instagram (carousel) | w04-2-best-vs-busiest-client | 6b28644569ca630ae25aae51 |
+| 2026-12-22 | pinterest | w04-2-best-vs-busiest-client | 6b286445544619e160468a12 |
+| 2026-12-23 | instagram (reel) | w04-3-owner-pay-buffer | 6b2864461ade8fa540cf29c0 |
+| 2026-12-23 | pinterest | w04-3-owner-pay-buffer | 6b286446544619e160468b35 |
+| 2026-12-24 | instagram (carousel) | w04-4-sale-still-costs | 6b2864470a2e7b2b42a51196 |
+| 2026-12-24 | pinterest | w04-4-sale-still-costs | 6b286447544619e160468b36 |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -85,3 +93,10 @@ Run log 2026-12-17 (Thursday batch, covers Fri Dec 18 - Sun Dec 20):
 - Chose new paying-yourself content over the older w02-5 carousel because w02-5's pin already ran; w02-4, w02-5, w02-6 remain unused on IG.
 - Alternation: last IG was the Dec 17 Reel, so Dec 18 carousel, Dec 19 Reel, Dec 20 carousel. Pinterest Dec 18-20 at 19:00 PT. Media attached by raw GitHub URL; Buffer accepted all and files confirmed on GitHub.
 - Next run (Sunday Dec 20) covers Mon Dec 21 - Thu Dec 24; next IG is a Reel. Buffer after this run: 7 scheduled (Pinterest Dec 17 + 6 new) + 4 old error entries.
+
+Run log 2026-12-20 (Sunday batch, covers Mon Dec 21 - Thu Dec 24):
+- Buffer showed 2 more IG carousel "spam" errors: Dec 18 (w03-5, 6b246f9f1944729d8893e1da) went live as network copy 6b25c9ca56554425b60058b1; Dec 20 (w03-7, 6b246fa151188606e6fc4672) had NO live copy as of 15:24 PT (~4h after due), so it probably did not publish. Not retried, not deleted (6 error entries now). Dec 19 Reel sent cleanly. Every carousel since Dec 9 has been flagged; no Reel has been.
+- Kept the alternation (David's Dec 7 rule): Dec 21 Reel, Dec 22 carousel, Dec 23 Reel, Dec 24 carousel. If David switches to Reels-only, the Dec 22/24 carousels can be re-rendered as Reels with tools/make_reel.py.
+- Wrote content/2026-12-w4a.json (4 posts), rendered to posts/2026-12-w4a/ with Reels for w04-1 and w04-3: 2027 money calendar (cash flow/taxes, tax disclaimer), best vs busiest client (pricing), owner pay buffer (paying yourself, Money Sheet CTA), sale-price test (should I buy it, short and calm for Dec 24). Math checked in Python. No price stated (no sales count confirmed since Dec 7).
+- Pinterest Dec 21-24 at 19:00 PT. Media attached by raw GitHub URL; files confirmed on GitHub; Buffer accepted all 8.
+- Monday Dec 21 review is next. Thursday Dec 24 batch covers Fri Dec 25 - Sun Dec 27; last IG will be the Dec 24 carousel, so next IG is a Reel. Buffer after this run: 9 scheduled (Pinterest Dec 20 + 8 new) + 6 old error entries.
