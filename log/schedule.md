@@ -43,11 +43,11 @@
 | 2026-12-20 | pinterest | w03-7-raise-three-ways | 6b246fa24487d8c969095f8f |
 | 2026-12-21 | instagram (reel) | w04-1-money-calendar-2027 | 6b2864280a2e7b2b42a50928 |
 | 2026-12-21 | pinterest | w04-1-money-calendar-2027 | 6b2864290a2e7b2b42a50929 |
-| 2026-12-22 | instagram (carousel) | w04-2-best-vs-busiest-client | 6b28644569ca630ae25aae51 |
+| 2026-12-22 | instagram (reel) | w04-2-best-vs-busiest-client | 6b28644569ca630ae25aae51 |
 | 2026-12-22 | pinterest | w04-2-best-vs-busiest-client | 6b286445544619e160468a12 |
 | 2026-12-23 | instagram (reel) | w04-3-owner-pay-buffer | 6b2864461ade8fa540cf29c0 |
 | 2026-12-23 | pinterest | w04-3-owner-pay-buffer | 6b286446544619e160468b35 |
-| 2026-12-24 | instagram (carousel) | w04-4-sale-still-costs | 6b2864470a2e7b2b42a51196 |
+| 2026-12-24 | instagram (reel) | w04-4-sale-still-costs | 6b2864470a2e7b2b42a51196 |
 | 2026-12-24 | pinterest | w04-4-sale-still-costs | 6b286447544619e160468b36 |
 
 Notes (2026-11-30 setup):
@@ -100,3 +100,7 @@ Run log 2026-12-20 (Sunday batch, covers Mon Dec 21 - Thu Dec 24):
 - Wrote content/2026-12-w4a.json (4 posts), rendered to posts/2026-12-w4a/ with Reels for w04-1 and w04-3: 2027 money calendar (cash flow/taxes, tax disclaimer), best vs busiest client (pricing), owner pay buffer (paying yourself, Money Sheet CTA), sale-price test (should I buy it, short and calm for Dec 24). Math checked in Python. No price stated (no sales count confirmed since Dec 7).
 - Pinterest Dec 21-24 at 19:00 PT. Media attached by raw GitHub URL; files confirmed on GitHub; Buffer accepted all 8.
 - Monday Dec 21 review is next. Thursday Dec 24 batch covers Fri Dec 25 - Sun Dec 27; last IG will be the Dec 24 carousel, so next IG is a Reel. Buffer after this run: 9 scheduled (Pinterest Dec 20 + 8 new) + 6 old error entries.
+
+Run log 2026-12-21 (Monday, after review; David approved Reels-only):
+- David said to switch carousels to Reels. Rendered reel.mp4 for w04-2 and w04-4 and edited the Buffer posts in place (same ids, same times and captions) from carousel to Reel: Dec 22 (6b28644569ca630ae25aae51) and Dec 24 (6b2864470a2e7b2b42a51196). Both raw URLs returned 200 and Buffer accepted both.
+- CLAUDE.md now says Instagram is Reels only (replaces the Dec 7 alternation rule). Future batches render a Reel for every post. Unused carousels w02-4, w02-5 and w02-6 can be turned into Reels if needed.
