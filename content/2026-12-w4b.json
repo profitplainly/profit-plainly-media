@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "w04-5-whats-actually-yours",
+    "pillar": "cash flow",
+    "slides": [
+      {"kind": "cover", "title": "$12,400 in the bank. How much is yours?", "body": "A 2-minute check before Jan 1"},
+      {"kind": "body", "title": "Subtract what's spoken for", "body": "Money set aside for taxes\n\nBills due in the next 30 days\n\nWork clients paid for that you haven't done yet"},
+      {"kind": "body", "title": "Example", "big": "$6,500", "body": "$12,400 in the bank\n- $3,100 for taxes\n- $2,000 bills due\n- $800 prepaid work"},
+      {"kind": "body", "title": "What it tells you", "body": "That's what you can safely use for owner pay, a buffer or a purchase.\n\nIt's usually less than the balance."},
+      {"kind": "cta", "title": "See your real number.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "Your bank balance isn't all yours. A quick check for the last week of the year:\n\nBalance\n- money set aside for taxes\n- bills due in the next 30 days\n- work clients paid for that you haven't done yet\n= what's actually yours\n\nExample: $12,400 - $3,100 - $2,000 - $800 = $6,500.\n\nThat $6,500 is what you can safely use for owner pay, a buffer or a purchase.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#cashflow #yearendreview #solopreneur #freelancetips #smallbusinessowner #businessfinance",
+    "pin": {"title": "How Much of Your Bank Balance Is Yours?", "bullets": ["Subtract tax money", "Subtract bills due in 30 days", "Subtract prepaid work not done"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How much of my business bank balance can I spend? A 2-minute check for freelancers",
+    "pin_text": "Start with your balance, then subtract money set aside for taxes, bills due in the next 30 days and prepaid work you haven't done yet. Example: $12,400 - $3,100 - $2,000 - $800 = $6,500 that's actually yours."
+  },
+  {
+    "slug": "w04-6-jan-15-estimate",
+    "pillar": "taxes",
+    "slides": [
+      {"kind": "cover", "title": "Jan 15: the last 2026 estimated-tax date.", "body": "3 weeks away. A quick way to size it"},
+      {"kind": "body", "title": "Who it's for", "body": "Self-employed people who pay quarterly estimates.\n\nOn the usual federal schedule, the Jan 15 payment covers Sep to Dec income."},
+      {"kind": "body", "title": "Example", "big": "$4,500", "body": "Profit Sep to Dec: $18,000\nSet-aside rate: 25%\n$18,000 x 25% = $4,500"},
+      {"kind": "body", "title": "Before you pay", "body": "Compare it with what's in your tax account.\n\nA tax pro or last year's return can confirm the right amount."},
+      {"kind": "cta", "title": "Know your profit first.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "Jan 15 is the last estimated-tax date for 2026 income on the usual federal schedule. It covers what you earned Sep to Dec.\n\nA quick way to size it:\nProfit Sep to Dec x your set-aside rate\n\nExample: $18,000 x 25% = $4,500. A common starting point is 25-30%, depending on your situation.\n\nThen compare it with what's already in your tax account.\n\nEducational only, not tax advice. Check your amount and dates with a tax pro.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#estimatedtaxes #quarterlytaxes #selfemployed #solopreneur #freelancetips #smallbusinessowner",
+    "pin": {"title": "Jan 15 Estimated Tax: Size It Fast", "bullets": ["Covers Sep to Dec income", "Profit x set-aside rate", "Example: $18,000 x 25% = $4,500"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How much to pay for the January 15 estimated tax payment: a quick check for self employed",
+    "pin_text": "On the usual federal schedule, the Jan 15 estimated payment covers Sep to Dec income. Quick sizing: profit for those months x your set-aside rate. Example: $18,000 x 25% = $4,500. A common starting point is 25-30%. Educational only, not tax advice."
+  },
+  {
+    "slug": "w04-7-split-first-deposit",
+    "pillar": "paying yourself",
+    "slides": [
+      {"kind": "cover", "title": "Your first 2027 payment. Split it first.", "body": "Before any of it gets spent"},
+      {"kind": "body", "title": "A starting split", "body": "5% Profit\n50% Owner pay\n15% Taxes\n30% Operating costs"},
+      {"kind": "body", "title": "Example", "big": "$2,000", "body": "$100 profit\n$1,000 owner pay\n$300 taxes\n$600 operating costs"},
+      {"kind": "body", "title": "Make it a habit", "body": "Move the money the day it lands.\n\nIf you set aside more than 15% for taxes, take the difference from owner pay."},
+      {"kind": "cta", "title": "Track every split on one page.", "body": "The One-Page Money Sheet. Link in bio."}
+    ],
+    "caption": "Start 2027 with one habit: split each payment the day it lands.\n\nA common starting split:\n5% profit, 50% owner pay, 15% taxes, 30% operating costs\n\nExample: a $2,000 payment becomes $100 profit, $1,000 owner pay, $300 taxes and $600 for operating costs.\n\nIf you set aside more than 15% for taxes, take the difference from owner pay. Adjust to fit your business.\n\nThe One-Page Money Sheet tracks each split. Link in bio.\n\n#payyourselffirst #ownerpay #solopreneur #selfemployed #moneyhabits #smallbusinessowner",
+    "pin": {"title": "Split Every Payment the Day It Lands", "bullets": ["5% profit, 50% owner pay", "15% taxes, 30% operating", "Example: $2,000 = $100 / $1,000 / $300 / $600"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How to split business income as a freelancer: a simple pay yourself first percentage",
+    "pin_text": "A common starting split for every payment: 5% profit, 50% owner pay, 15% taxes, 30% operating costs. Example: a $2,000 payment becomes $100, $1,000, $300 and $600. If you set aside more for taxes, take it from owner pay."
+  }
+]
