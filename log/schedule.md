@@ -49,6 +49,12 @@
 | 2026-12-23 | pinterest | w04-3-owner-pay-buffer | 6b286446544619e160468b35 |
 | 2026-12-24 | instagram (reel) | w04-4-sale-still-costs | 6b2864470a2e7b2b42a51196 |
 | 2026-12-24 | pinterest | w04-4-sale-still-costs | 6b286447544619e160468b36 |
+| 2026-12-25 | instagram (reel) | w04-5-whats-actually-yours | 6b2daa17a2e993389514cc79 |
+| 2026-12-25 | pinterest | w04-5-whats-actually-yours | 6b2daa2abc1a406ff0cdd07e |
+| 2026-12-26 | instagram (reel) | w04-6-jan-15-estimate | 6b2daa2abc1a406ff0cdd080 |
+| 2026-12-26 | pinterest | w04-6-jan-15-estimate | 6b2daa2b61e424a9f8c56fa5 |
+| 2026-12-27 | instagram (reel) | w04-7-split-first-deposit | 6b2daa2b855b53063118aa7f |
+| 2026-12-27 | pinterest | w04-7-split-first-deposit | 6b2daa2c855b53063118ab5f |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -104,3 +110,9 @@ Run log 2026-12-20 (Sunday batch, covers Mon Dec 21 - Thu Dec 24):
 Run log 2026-12-21 (Monday, after review; David approved Reels-only):
 - David said to switch carousels to Reels. Rendered reel.mp4 for w04-2 and w04-4 and edited the Buffer posts in place (same ids, same times and captions) from carousel to Reel: Dec 22 (6b28644569ca630ae25aae51) and Dec 24 (6b2864470a2e7b2b42a51196). Both raw URLs returned 200 and Buffer accepted both.
 - CLAUDE.md now says Instagram is Reels only (replaces the Dec 7 alternation rule). Future batches render a Reel for every post. Unused carousels w02-4, w02-5 and w02-6 can be turned into Reels if needed.
+
+Run log 2026-12-24 (Thursday batch, covers Fri Dec 25 - Sun Dec 27):
+- Buffer before this run: 1 scheduled (Pinterest Dec 24) + the same 6 old IG carousel error entries; no new errors. Dec 25-27 were empty on both channels.
+- Wrote content/2026-12-w4b.json (3 posts), rendered to posts/2026-12-w4b/ with a Reel for every post (Reels-only rule): what's actually yours in the bank (cash flow, the review's winning pillar; calm specific-number hook), Jan 15 estimated tax (taxes, disclaimer in caption, seasonal lead-in), split your first 2027 payment 5/50/15/30 (paying yourself, Money Sheet CTA; caption notes to take extra tax set-aside from owner pay so it stays consistent with the 25% example). Math checked in Python. No price stated (no sales count confirmed since Dec 7).
+- Dec 25 copy kept short and calm per plan.md. IG Reels at 11:30 PT, Pinterest at 19:00 PT, all pins to the free Profit Check. Media attached by raw GitHub URL; files confirmed on GitHub; Buffer accepted all 6.
+- Buffer after this run: 7 scheduled (Pinterest Dec 24 + 6 new) + 6 old error entries. Next run (Sunday Dec 27) covers Mon Dec 28 - Thu Dec 31; w5 plan leans taxes + new-year numbers (Jan 15 main reminder is planned for ~Jan 8, so avoid repeating w04-6 before then).
