@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "w05-1-monthly-number-2027",
+    "pillar": "cash flow",
+    "slides": [
+      {"kind": "cover", "title": "What do you need to bring in each month in 2027?", "body": "Work it out in 3 lines"},
+      {"kind": "body", "title": "Add up one month", "body": "Business costs: software, insurance, phone, fees\n\nThe owner pay you want each month"},
+      {"kind": "body", "title": "Example", "big": "$6,400", "body": "$1,800 costs + $3,000 pay = $4,800\nSet aside 25% for taxes\n$4,800 / 0.75 = $6,400"},
+      {"kind": "body", "title": "Divide, don't add 25%", "body": "$4,800 + 25% = $6,000. Take 25% of that for tax and $4,500 is left.\n\nDividing by 0.75 keeps the full $4,800."},
+      {"kind": "cta", "title": "Know your numbers first.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "Your 2027 monthly number, in 3 lines:\n\n1. Business costs for one month\n2. + the owner pay you want\n3. / (1 - your tax set-aside rate)\n\nExample: $1,800 + $3,000 = $4,800. With a 25% set-aside: $4,800 / 0.75 = $6,400 a month.\n\nWhy divide instead of adding 25%? $4,800 + 25% = $6,000, and 25% of $6,000 for tax leaves only $4,500.\n\n25% is a common starting point, not a rule. Educational only, not tax advice.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#breakeven #cashflow #solopreneur #freelancetips #smallbusinessowner #businessfinance",
+    "pin": {"title": "Your 2027 Monthly Revenue Number", "bullets": ["Monthly costs + owner pay", "Divide by (1 - tax rate)", "Example: $4,800 / 0.75 = $6,400"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How much do I need to make each month as a freelancer? A 3-line break-even formula",
+    "pin_text": "Add one month of business costs and the owner pay you want, then divide by (1 - your tax set-aside rate). Example: $1,800 + $3,000 = $4,800; $4,800 / 0.75 = $6,400 a month. Educational only, not tax advice."
+  },
+  {
+    "slug": "w05-2-enough-set-aside",
+    "pillar": "taxes",
+    "slides": [
+      {"kind": "cover", "title": "Did you set aside enough for 2026 taxes?", "body": "A 3-line check before Jan 1"},
+      {"kind": "body", "title": "The check", "body": "2026 profit x your set-aside rate\n\nMinus estimates already paid\n\nMinus what's in your tax account"},
+      {"kind": "body", "title": "Example", "big": "$900", "body": "$52,000 x 25% = $13,000\n- $9,000 estimates paid\n- $3,100 in tax account\n= $900 short"},
+      {"kind": "body", "title": "If you're short", "body": "Move a little each week in January.\n\nA tax pro can confirm what you actually owe and when."},
+      {"kind": "cta", "title": "Know your 2026 profit.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "A quick year-end tax check:\n\n2026 profit x your set-aside rate\n- estimated payments already made\n- what's in your tax account\n= what's still uncovered\n\nExample: $52,000 x 25% = $13,000. Minus $9,000 paid and $3,100 saved = $900 short.\n\n25% is a rough starting point; your real bill depends on your situation. If you're short, move a little each week in January.\n\nEducational only, not tax advice. Confirm your numbers with a tax pro.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#selfemployedtaxes #taxsavings #solopreneur #selfemployed #freelancetips #smallbusinessowner",
+    "pin": {"title": "Did You Save Enough for Taxes?", "bullets": ["Profit x set-aside rate", "Minus estimates paid", "Minus your tax account"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How to check if you saved enough for self employment taxes: a year-end 3-line check",
+    "pin_text": "Multiply your yearly profit by your set-aside rate, then subtract estimated payments made and what's in your tax account. Example: $52,000 x 25% = $13,000; minus $9,000 and $3,100 = $900 short. Educational only, not tax advice."
+  },
+  {
+    "slug": "w05-3-billable-hours-2027",
+    "pillar": "pricing",
+    "slides": [
+      {"kind": "cover", "title": "You won't bill 2,080 hours in 2027.", "body": "Price for the hours you'll really bill"},
+      {"kind": "body", "title": "Where 2,080 comes from", "body": "40 hours x 52 weeks.\n\nIt leaves no room for admin, sales, holidays or sick days."},
+      {"kind": "body", "title": "Example", "big": "$80/hr", "body": "Goal: $90,000 for pay + costs\n46 weeks x 25 billable hours = 1,150\n$90,000 / 1,150 = $78.26, round to $80"},
+      {"kind": "body", "title": "The gap", "body": "At 2,080 hours, the same goal looks like $43 an hour.\n\nThat's why a rate can feel fine while money feels tight."},
+      {"kind": "cta", "title": "Find your real hourly rate.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "2,080 hours = 40 hours x 52 weeks. Almost no solo owner bills that.\n\nPrice for the hours you'll actually bill:\n\nExample goal: $90,000 for owner pay + business costs\n46 working weeks x 25 billable hours = 1,150 hours\n$90,000 / 1,150 = $78.26, rounded to $80 an hour\n\nAt 2,080 hours the same goal looks like $43 an hour. That gap is why a rate can feel fine while money feels tight.\n\n25 billable hours is a common starting point. Use your own number.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#pricingstrategy #hourlyrate #freelancetips #consultant #solopreneur #smallbusinessowner",
+    "pin": {"title": "Set Your 2027 Rate on Real Hours", "bullets": ["Not 2,080 hours", "46 weeks x 25 hours = 1,150", "$90,000 / 1,150 = about $80/hr"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How to calculate your freelance hourly rate using real billable hours, not 2,080",
+    "pin_text": "2,080 hours assumes 40 billable hours every week of the year. Use your real billable hours instead. Example: $90,000 goal / (46 weeks x 25 hours = 1,150) = $78.26, about $80 an hour, not $43."
+  },
+  {
+    "slug": "w05-4-dec-31-snapshot",
+    "pillar": "cash flow",
+    "slides": [
+      {"kind": "cover", "title": "Write down 3 numbers tonight.", "body": "Your Dec 31 money snapshot"},
+      {"kind": "body", "title": "The 3 numbers", "body": "In the bank\n\nOwed to you (unpaid invoices)\n\nYou owe (bills, card balances)"},
+      {"kind": "body", "title": "Example", "big": "$10,900", "body": "$9,200 in the bank\n+ $3,400 owed to you\n- $1,700 you owe"},
+      {"kind": "body", "title": "Why tonight", "body": "It's your starting line for 2027.\n\nCheck again on Mar 31 and you'll see which way you moved."},
+      {"kind": "cta", "title": "Keep your snapshots on one page.", "body": "The One-Page Money Sheet. Link in bio."}
+    ],
+    "caption": "One small thing for Dec 31: write down 3 numbers.\n\nIn the bank\n+ owed to you (unpaid invoices)\n- you owe (bills, card balances)\n\nExample: $9,200 + $3,400 - $1,700 = $10,900.\n\nThat's your starting line for 2027. Do it again on Mar 31 and you'll see which way you moved.\n\nThe One-Page Money Sheet keeps every snapshot on one page. Link in bio.\n\nHappy new year.\n\n#newyearplanning #cashflow #solopreneur #moneyhabits #smallbusinessowner #freelancer",
+    "pin": {"title": "Your Year-End Money Snapshot", "bullets": ["Cash in the bank", "+ unpaid invoices", "- bills and card balances"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "Year end money snapshot for small business owners: 3 numbers to write down Dec 31",
+    "pin_text": "Write down what's in the bank, what clients owe you and what you owe. Example: $9,200 + $3,400 - $1,700 = $10,900. It's your starting line for the new year; check again at the end of March."
+  }
+]
