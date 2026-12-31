@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "w05-5-owner-raise-2027",
+    "pillar": "paying yourself",
+    "slides": [
+      {"kind": "cover", "title": "A $300 raise for you needs $400 more revenue.", "body": "The math behind a 2027 owner raise"},
+      {"kind": "body", "title": "Why it's more than $300", "body": "Owner pay comes out of profit.\n\nProfit gets taxed first, so the business has to earn more than the raise."},
+      {"kind": "body", "title": "Example", "big": "$400/mo", "body": "Owner pay $3,000 to $3,300 = +$300\nSet aside 25% for taxes\n$300 / 0.75 = $400 more a month"},
+      {"kind": "body", "title": "Where the $400 comes from", "body": "At $80 an hour, that's 5 more billable hours a month.\n\nOr a rate increase, or one less tool."},
+      {"kind": "cta", "title": "Plan owner pay on one page.", "body": "The One-Page Money Sheet. Link in bio."}
+    ],
+    "caption": "Want to pay yourself more in 2027? Work out what the business has to earn first.\n\nExample: owner pay goes from $3,000 to $3,300 a month, a $300 raise.\nWith a 25% tax set-aside: $300 / 0.75 = $400 more revenue a month.\nAt $80 an hour, that's 5 more billable hours a month.\n\nSmall raise, clear target. 25% is a common starting point, not a rule. Educational only, not tax advice.\n\nThe One-Page Money Sheet tracks owner pay month by month. Link in bio.\n\nHappy new year.\n\n#payyourselffirst #ownerpay #solopreneur #selfemployed #smallbusinessowner #freelancer",
+    "pin": {"title": "Give Yourself a 2027 Raise", "bullets": ["Raise / (1 - tax rate)", "$300 / 0.75 = $400 a month", "= 5 billable hours at $80"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How much more do I need to earn to pay myself more? Owner pay raise math for freelancers",
+    "pin_text": "Divide the raise you want by (1 - your tax set-aside rate). Example: a $300 a month owner pay raise / 0.75 = $400 more revenue a month, about 5 billable hours at $80. Educational only, not tax advice."
+  },
+  {
+    "slug": "w05-6-annual-vs-monthly",
+    "pillar": "should I buy it",
+    "slides": [
+      {"kind": "cover", "title": "$288 a year or $30 a month?", "body": "The 10-month test for new-year sign-ups"},
+      {"kind": "body", "title": "The annual pitch", "body": "\"Save 20% when you pay yearly.\"\n\nOnly true if you keep using it."},
+      {"kind": "body", "title": "Example", "big": "9.6 months", "body": "$30 x 12 = $360 a year\nAnnual plan: $288 (20% off)\n$288 / $30 = 9.6 months"},
+      {"kind": "body", "title": "The test", "body": "Sure you'll use it 10+ months? Annual saves $72.\n\nNot sure? Pay monthly and decide in April."},
+      {"kind": "cta", "title": "Know what you can afford.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "January is when tools push \"save 20% with annual billing.\"\n\nQuick test: annual price / monthly price = months you must keep using it.\n\nExample: $30 a month = $360 a year. Annual plan: $288.\n$288 / $30 = 9.6 months.\n\nSure you'll use it 10+ months? Annual saves $72.\nNot sure? Pay monthly, check in April, switch later if it earns its place.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#businessexpenses #solopreneur #smallbusinesstips #freelancer #smallbusinessowner #moneytips",
+    "pin": {"title": "Annual or Monthly Plan?", "bullets": ["Annual / monthly = months", "$288 / $30 = 9.6 months", "Under 10 months? Pay monthly"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "Should I pay annually or monthly for business software? A 10-month break-even test",
+    "pin_text": "Divide the annual price by the monthly price to see how many months you must keep using a tool. Example: $288 / $30 = 9.6 months. If you're not sure you'll use it 10+ months, pay monthly."
+  },
+  {
+    "slug": "w05-7-set-aside-rate-2027",
+    "pillar": "taxes",
+    "slides": [
+      {"kind": "cover", "title": "$10,350 / $46,000 = 22.5%", "body": "Find your 2027 tax set-aside rate"},
+      {"kind": "body", "title": "Use your last return", "body": "Total tax on your last filed return\n\nDivided by your business profit that year"},
+      {"kind": "body", "title": "Example", "big": "25%", "body": "$10,350 tax / $46,000 profit = 22.5%\nProfit growing? Round up\n22.5% to 25%"},
+      {"kind": "body", "title": "Then use it every time", "body": "$4,000 payment in: $1,000 to the tax account.\n\nSame rate, every payment, all year."},
+      {"kind": "cta", "title": "Know your profit first.", "body": "Free 5-Minute Profit Check. Takes 5 minutes."}
+    ],
+    "caption": "Pick one tax set-aside rate for 2027 and use it on every payment.\n\nA simple way to find it:\nTotal tax on your last filed return / your business profit that year.\n\nExample: $10,350 / $46,000 = 22.5%. Profit growing? Round up to 25%.\nThen a $4,000 payment in = $1,000 to the tax account.\n\nIt's a rule of thumb, not a calculation of what you'll owe. Educational only, not tax advice. A tax pro can confirm your rate.\n\nFree 5-Minute Profit Check. Link in bio.\n\n#selfemployedtaxes #taxsavings #solopreneur #selfemployed #freelancetips #smallbusinessowner",
+    "pin": {"title": "Your 2027 Tax Set-Aside Rate", "bullets": ["Last year's tax / profit", "$10,350 / $46,000 = 22.5%", "Round up: 25% of every payment"], "cta": "Free 5-Minute Profit Check"},
+    "pin_title": "How much should I set aside for taxes as a freelancer? Find your rate from last year's return",
+    "pin_text": "Divide the total tax on your last return by your business profit that year. Example: $10,350 / $46,000 = 22.5%, rounded up to 25%. Then move 25% of every payment to a tax account. Educational only, not tax advice."
+  }
+]
