@@ -63,6 +63,12 @@
 | 2026-12-30 | pinterest | w05-3-billable-hours-2027 | 6b319ec2ff2c8162da999394 |
 | 2026-12-31 | instagram (reel) | w05-4-dec-31-snapshot | 6b319ec3da623337d258648e |
 | 2026-12-31 | pinterest | w05-4-dec-31-snapshot | 6b319ec3cd21efd262ca33f8 |
+| 2027-01-01 | instagram (reel) | w05-5-owner-raise-2027 | 6b36e4b357624d7ef77399ba |
+| 2027-01-01 | pinterest | w05-5-owner-raise-2027 | 6b36e4c9bb0f54f22d230607 |
+| 2027-01-02 | instagram (reel) | w05-6-annual-vs-monthly | 6b36e4c87dc5efb273ee62da |
+| 2027-01-02 | pinterest | w05-6-annual-vs-monthly | 6b36e4c9e2ea5b48368e6619 |
+| 2027-01-03 | instagram (reel) | w05-7-set-aside-rate-2027 | 6b36e4c81ce30ac4b7bc137e |
+| 2027-01-03 | pinterest | w05-7-set-aside-rate-2027 | 6b36e4ca2d966fc1e3732a22 |
 
 Notes (2026-11-30 setup):
 - Week-1 posts w01-5, w01-6, w01-7 are already rendered in posts/2026-12-w1/ and NOT yet scheduled. The next batch run should schedule these first (Instagram Dec 5-7) before writing new content.
@@ -130,3 +136,10 @@ Run log 2026-12-27 (Sunday batch, covers Mon Dec 28 - Thu Dec 31):
 - Wrote content/2026-12-w5a.json (4 posts), rendered to posts/2026-12-w5a/ with a Reel for every post: 2027 monthly revenue number (cash flow/break-even, divide-by-0.75 tax gross-up, disclaimer), did you set aside enough for 2026 taxes (taxes, disclaimer; a year-end check, not a repeat of the Jan 15 sizing post), real billable hours vs 2,080 (pricing), Dec 31 three-number snapshot (cash flow, Money Sheet CTA, short and calm for NYE). Cash flow got 2 slots as the review's winning pillar; paying yourself / should I buy it skipped this run (they ran Dec 27 / Dec 24). Math checked in Python. No price stated (no sales count confirmed since Dec 7).
 - IG Reels at 11:30 PT, Pinterest at 19:00 PT, all pins to the free Profit Check. Media attached by raw GitHub URL; files confirmed on GitHub; Buffer accepted all 8.
 - Buffer after this run: 9 scheduled (Pinterest Dec 27 + 8 new) + 6 old error entries. Next run (Thursday Dec 31) covers Fri Jan 1 - Sun Jan 3; January plan is due from the Jan 1 monthly refresh. Main Jan 15 reminder planned ~Jan 8.
+
+Run log 2026-12-31 (Thursday batch, covers Fri Jan 1 - Sun Jan 3):
+- Buffer before this run: 1 scheduled (Pinterest Dec 31) + the same 6 old IG carousel error entries; no new errors. Jan 1-3 were empty on both channels. No schedule notes asked for pre-rendered posts first.
+- Wrote content/2026-12-w5b.json (3 posts, kept the w5 file name since plan.md's w5 runs Dec 28 - Jan 3), rendered to posts/2026-12-w5b/ with a Reel for every post: owner raise math, $300 raise / 0.75 = $400 more revenue (paying yourself, Money Sheet CTA, tax disclaimer, short and calm for Jan 1), annual vs monthly 10-month test, $288 / $30 = 9.6 months (should I buy it), 2027 set-aside rate from the last filed return, $10,350 / $46,000 = 22.5%, rounded to 25% (taxes, disclaimer). These fill the two pillars skipped Dec 28-31 plus January's taxes/new-year theme, without repeating the Jan 15 sizing post (main reminder still planned ~Jan 8). Every cover leads with a specific dollar figure (last review: the date + dollar hook won). Math checked in Python. No price stated (sales count still unconfirmed).
+- January plan (log/plan.md) isn't written yet; the Jan 1 monthly refresh should write it. Topics here used CLAUDE.md's seasonal note (Jan = taxes & new-year numbers).
+- IG Reels at 11:30 PT, Pinterest at 19:00 PT, all pins to the free Profit Check. Media attached by raw GitHub URL; files confirmed on GitHub; Buffer accepted all 6.
+- Buffer after this run: 7 scheduled (Pinterest Dec 31 + 6 new) + 6 old error entries. Next run (Sunday Jan 3) covers Mon Jan 4 - Thu Jan 7.
