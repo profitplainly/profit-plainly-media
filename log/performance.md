@@ -1,14 +1,16 @@
 # Performance log
 
 ## Learnings
-_Rewritten 2026-12-01 (monthly refresh). November had no posts. The engine went live Dec 1 and the first Instagram post sent at 11:32 PT today. Buffer reported 0 posts for Nov 1–30. Nothing here is proven by data yet. These are working hypotheses for December, to confirm or drop at the Monday reviews._
+_Rewritten 2027-01-01 (monthly refresh), covering December 2026, the first full month. Buffer aggregates for Dec 2-31 PT (free plan only allows 31 days back; Dec 1 adds 1 IG post with 1 view) plus the four Monday reviews._
 
-- **Baseline:** 1 post sent (IG w01-1-profit-vs-bank). 7 more scheduled (IG + Pinterest Dec 2–4, Pinterest Dec 1). No metrics yet. First real read is the Monday Dec 7 review.
-- **Hypothesis 1, Instagram:** carousels with one concrete worked example (e.g. real-hourly-rate math) get more saves than list-only carousels. Test: compare saves on w01-3 (worked example) with w01-1 (list).
-- **Hypothesis 2, Pinterest:** "how much / how to calculate" titles (tax set-aside, hourly rate) get more pin clicks than statement titles. Pinterest is slow to warm up, so judge it over 3–4 weeks, not 1.
-- **Hypothesis 3, CTA:** the free Profit Check CTA gets more link activity than the Money Sheet CTA. Keep the 5:2 ratio until data says otherwise.
-- **Process:** Buffer's free-plan cap (10 scheduled across the org) holds about 5 days of IG+Pinterest. Sunday/Thursday batches fit only if the earlier posts have already sent. Always count before scheduling.
-- **Price messaging:** no Monday review has confirmed a sales count yet, so posts must NOT state the $19 launch price (CLAUDE.md rule).
+- **December totals:** 61 posts sent (Instagram 30, Pinterest 31; IG Dec 13 held empty). Instagram: 189 views, 156 reach, 0 likes/saves/shares/comments/follows, avg watch 1.63s. Pinterest: 42 impressions, 0 saves, 0 clicks. No errors since Dec 20; the 6 old carousel "spam" entries (Dec 9-20) still sit in Buffer.
+- **Instagram trend is falling, not building.** Weekly views: 2, 51, 83, 47, then 4 for Dec 28-31 (4 Reels: 2, 1, 1, 0 views; 3 reach total). After 4 weeks the account has 0 follows and 0 interactions, so Instagram has no signal to widen distribution. Carousels were dead from Dec 9 (spam-flagged); Reels are the only format getting shown, and even they now get ~1 viewer each.
+- **Hooks:** the two best Reels opened on a calm, concrete promise or a date + dollar figure: w03-2 money date ("15 minutes, 4 numbers", 53 views, 7.75s avg watch, the only Reel watched past halfway) and w04-6 Jan 15 estimate (26 views). Question hooks (w03-6, 1.22s) and list hooks did worse. Pillars: cash flow / money routine led Dec 7-20, taxes led Dec 21-27. Pricing and should-I-buy-it never led.
+- **Format problem is the main suspect:** static slides with a silent audio track, 14.4s long. Nearly everyone leaves in 1-2s. January tests: (a) attach Instagram audio through Buffer (search_instagram_audio), (b) put the key number on frame 1 in large type, (c) a shorter cut if make_reel.py gets an option for it. Change one thing at a time so the Monday reviews can tell what worked.
+- **Pinterest is slowly indexing:** weekly impressions 0, 0, 4, 12, with 42 for the month once late counts came in. Still no saves or clicks. "How to calculate" titles with the number in the title stay the default; judge again at the Feb 1 refresh.
+- **CTA:** no link activity on either CTA, so the 5:2 Profit Check : Money Sheet ratio is untested. Keep it.
+- **Price line:** sales count last confirmed Dec 7 (0 sales). No Monday review since could check Gumroad, so posts must not state the $19 launch price until David re-confirms the count.
+- **Process:** 10-post Buffer cap held the Sunday/Thursday rhythm fine. Free-plan Insights only reach 31 days back, so the monthly refresh must run on the 1st (or use the weekly notes).
 
 ## Weekly notes
 
